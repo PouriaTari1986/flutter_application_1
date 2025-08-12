@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "303877056436",
+    "project_id": "codyadfire",
+    "storage_bucket": "codyadfire.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:303877056436:android:14fca7f52cc280048b34e1",
+        "android_client_info": {
+          "package_name": "com.example.flutter_application_1"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBsu64gCAoeGKS-VhHrXXEw8IzQs8HJhG0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
